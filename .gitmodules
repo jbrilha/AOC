@@ -10,3 +10,6 @@
 [submodule "2025"]
 	path = 2025
 	url = git@github.com:jbrilha/AOC_2025.git
+[submodule "2026"]
+	path = 2026
+	url = https://github.com/jbrilha/AOC_2026
